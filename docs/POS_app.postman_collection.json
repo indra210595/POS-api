@@ -1,0 +1,334 @@
+{
+  "info": {
+    "_postman_id": "b97cda7a-34e5-4057-add8-1314127472a3",
+    "name": "POS_app",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "2129794"
+  },
+  "item": [
+    {
+      "name": "default_route",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nama\": \"upin\",\r\n  \"member_id\": \"MEMBER-002\"\r\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"username\": \"admin\",\r\n  \"password\": \"admin\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/api/auth/register",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "auth",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"username\": \"admin\",\r\n  \"password\": \"admin\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "member_list",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc3NTAzNzU1OCwianRpIjoiNzRlZDA4MWUtYWFlMy00NzIzLTk5NDgtMjVkYzNiMGQ1MDdiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjIiLCJuYmYiOjE3NzUwMzc1NTgsImNzcmYiOiJiMzNkYWQ4OC1iYmJhLTQ2NmYtODUwNC1jNDcxZDJkYWY3OGQiLCJleHAiOjE3NzUwMzg0NTh9.DqJF28cCzy0j9q_L1B5cZLSmQevKpN2kRvF_2jEO1bc",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"username\": \"admin\",\r\n  \"password\": \"admin\"\r\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/api/members/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "members",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "member_add",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc3NTAzNzU1OCwianRpIjoiNzRlZDA4MWUtYWFlMy00NzIzLTk5NDgtMjVkYzNiMGQ1MDdiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjIiLCJuYmYiOjE3NzUwMzc1NTgsImNzcmYiOiJiMzNkYWQ4OC1iYmJhLTQ2NmYtODUwNC1jNDcxZDJkYWY3OGQiLCJleHAiOjE3NzUwMzg0NTh9.DqJF28cCzy0j9q_L1B5cZLSmQevKpN2kRvF_2jEO1bc",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nama\": \"Terry\",\r\n    \"member_id\": \"POS_002\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/api/members/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "members",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "transactions_bayar",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc3NTAzODI1NiwianRpIjoiODk2OGI0YmMtODIyYy00ZjhkLTlkZWMtYzQyNWUwNmM1NmIyIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjIiLCJuYmYiOjE3NzUwMzgyNTYsImNzcmYiOiI5ZDAxYjk0Yi03NWFjLTQ4ODMtYWE0Yy00ZTc2YjczOWE0ZDMiLCJleHAiOjE3NzUwNDE4NTZ9.GXVaPZlUv4PU3mIFEM_BZS2y78NuCVZ6t09tKkvIaaA",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"member_id\": \"1\",\r\n    \"total_belanja\": 100000\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/api/transactions/bayar",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "transactions",
+            "bayar"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "transactions_bayar",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"member_id\": \"POS_002\",\r\n    \"total_belanja\": 100000\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:5000/api/transactions/bayar",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "transactions",
+                "bayar"
+              ]
+            }
+          },
+          "status": "CREATED",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Server",
+              "value": "Werkzeug/3.1.7 Python/3.12.6"
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 01 Apr 2026 10:02:40 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "185"
+            },
+            {
+              "key": "Connection",
+              "value": "close"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Transaction for member Terry with ID POS_002 has been created successfully\",\n    \"poin_earned\": 10,\n    \"poin_total\": 10,\n    \"status\": \"success\",\n    \"total_belanja\": 100000\n}"
+        }
+      ]
+    },
+    {
+      "name": "member_history",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc3NTAzODI1NiwianRpIjoiODk2OGI0YmMtODIyYy00ZjhkLTlkZWMtYzQyNWUwNmM1NmIyIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjIiLCJuYmYiOjE3NzUwMzgyNTYsImNzcmYiOiI5ZDAxYjk0Yi03NWFjLTQ4ODMtYWE0Yy00ZTc2YjczOWE0ZDMiLCJleHAiOjE3NzUwNDE4NTZ9.GXVaPZlUv4PU3mIFEM_BZS2y78NuCVZ6t09tKkvIaaA",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"member_id\": \"1\",\r\n    \"total_belanja\": 100000\r\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/api/members/POS_001/history",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "members",
+            "POS_001",
+            "history"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
